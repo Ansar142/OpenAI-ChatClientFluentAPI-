@@ -1,4 +1,4 @@
-package com.myAI.testOpenAI;
+package com.myAI.testOpenAI_Ollama;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

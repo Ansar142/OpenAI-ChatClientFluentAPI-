@@ -1,0 +1,12 @@
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}   # Reads from environment variable
+      chat:
+        options:
+          model: gpt-4o-mini       # OpenAI model
+    ollama:
+      base-url: http://localhost:11434   # Ollama default server
+      chat:
+        options:
+          model: llama3.2:1b      # Ollama model

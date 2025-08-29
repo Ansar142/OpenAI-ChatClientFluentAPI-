@@ -1,4 +1,4 @@
-package com.myAI.testOpenAI;
+package com.myAI.testOpenAI_Ollama;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
